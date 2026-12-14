@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Mitral valve leaflet segmentation and 3D reconstruction from 3D TEE"
+authors:
+  - family-names: Aurangpure
+    given-names: Aryan R.
+  - family-names: Pacharaney
+    given-names: Utkarsha
+license: MIT
